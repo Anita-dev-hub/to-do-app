@@ -1,3 +1,53 @@
-h1{
-    color: rgb(68, 52, 16);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
+
+body {
+    font-family: 'Montserrat', 'Lato', sans-serif;
+    color: #222;
+    line-height: 1.6;
+    /*background-image: url("images.jpg");*/
+    background-color: rgb(172, 245, 148);
+}
+div.img{
+    border-radius: 40%;
+    display: flex;
+    justify-content: flex-end;
+}
+div img{ 
+    border-radius: 3%;
+}
+.navbar {
+    display: flex;
+    justify-content: center;
+}
+nav{
+    margin: -100px;
+    margin-right: 27%;
+}
+
+h1 {
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 70px;
+    color: rgb(28, 22, 6);
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+div.app{
+    height: inherit;
+    width: 22%;
+    margin-top: 50px;
+    margin-left: 21%;
+    margin-right: 41%;
+    background-color: rgb(12, 172, 57);
+    padding: 21px;
+    border-radius: 5%;
+    border-width: 2px;
+    border-color: #222;
+    border-inline-start-width: 1em;
+}
+
